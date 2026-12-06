@@ -286,7 +286,7 @@ window.archive=[
   },
   {
     "id": "review-0",
-    "title": "Walking on A Moment So Fleeting—Watching the Mystery of Jiang Jie's Life",
+    "title": "Walking Between Reverence and Reflection: Gazing into Jiang Jie’s Mysteries of Life",
     "year": "2023",
     "tags": [
       "writing"
@@ -294,14 +294,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "行走在俯仰之间，注视姜杰的生命谜团",
+    "date": "2023-08",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://www.theartjournal.cn/archives/exhibitions/117461"
   },
   {
     "id": "review-1",
-    "title": "Artists Haven’t Forgotten—20 Years Since 9/11",
+    "title": "The Artists Have Not Forgotten: 20 Years After 9/11",
     "year": "2021",
     "tags": [
       "writing"
@@ -309,14 +315,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "艺术家们没有忘记：‘9·11’20年祭",
+    "date": "2021-09",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://www.theartjournal.cn/archives/news/68521"
   },
   {
     "id": "review-2",
-    "title": "Starting Anew at the Crossroads—Choices and Futures of New Art Graduates",
+    "title": "Restarting at the Watershed: Conversations with Graduates from CAFA, CAA, and GAC",
     "year": "2021",
     "tags": [
       "writing"
@@ -324,14 +336,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "在分水岭再启程：与央美、国美和广美师生在毕业季谈他们经历的选择和艺术的未来",
+    "date": "2021-07",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://mp.weixin.qq.com/s/5ZX83k5OSGWLesE3ipZwjg"
   },
   {
     "id": "review-3",
-    "title": "Stimulation of the State of Exception and the New World of Online Art in the Post-Epidemic Era",
+    "title": "New Spaces in the State of Exception: Online Art After the Pandemic",
     "year": "2021",
     "tags": [
       "writing"
@@ -339,14 +357,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China (print edition).",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "例外状态的激发，后疫情时代线上艺术新世界",
+    "date": "2021-05",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": true,
+    "articleUrl": ""
   },
   {
     "id": "review-4",
-    "title": "New Spaces Activated by the State of Exception: When the New World of Online Art Opens Up",
+    "title": "When the Online Art World Was Opened: New Spaces Triggered by Exception",
     "year": "2021",
     "tags": [
       "writing"
@@ -354,14 +378,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "例外状态激发的新空间：当线上艺术新世界被打开",
+    "date": "2021-04",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://www.theartjournal.cn/archives/news/66691"
   },
   {
     "id": "review-5",
-    "title": "Contemporary Art Leaps Into The Digital Era—The Emerging Global Digital Map of Art Events",
+    "title": "Year Zero of Contemporary Art Going Online: A Coded Map of Global Digital Art Activity",
     "year": "2021",
     "tags": [
       "writing"
@@ -369,14 +399,20 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "当代艺术跃入线上的“数字元年”，正在编码的全球艺术界数字活动地图",
+    "date": "2021-02",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://www.theartjournal.cn/archives/news/63491"
   },
   {
     "id": "review-6",
-    "title": "Sisyphus and The Ship of Theseus—Li Binyuan’s Decade-Long Journey of Self-Sculpture",
+    "title": "Sisyphus and Theseus’ Ship: A Decade of Self-Sculpting by Li Binyuan",
     "year": "2019",
     "tags": [
       "writing"
@@ -384,9 +420,15 @@ window.archive=[
     "zones": [
       "field"
     ],
-    "description": "Published writing / review. The Art Journal (formerly The Art Newspaper China).",
+    "description": "Published in The Art Newspaper China.",
     "credit": "",
     "links": [],
-    "selected": false
+    "selected": false,
+    "titleZh": "‘西西弗斯’与‘忒修斯之船’：厉槟源的十年自我雕塑之路",
+    "date": "2019-12",
+    "publication": "The Art Newspaper China / 艺术新闻中文版",
+    "published": true,
+    "print": false,
+    "articleUrl": "https://www.theartjournal.cn/archives/exhibitions/52203"
   }
 ];
