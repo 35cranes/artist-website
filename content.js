@@ -46,9 +46,10 @@ window.archive=[
       "field"
     ],
     "description": "A collective, month-long experiment in gathering on water in Zhujiajiao, Shanghai. The open call proposed conferences as temporary institutions in which participants could invent their own meeting titles, rules, roles and formats. Documentation of the realized programme is to be added.",
-    "credit": "",
+    "credit": "Role: Co-organizer.",
     "links": [],
-    "selected": true
+    "selected": true,
+    "role": "Co-organizer"
   },
   {
     "id": "rotten-angels",
@@ -63,9 +64,10 @@ window.archive=[
       "games"
     ],
     "description": "A collective Shanzhai MFA project in Wuhan, announced for March 31–April 15, 2026. The invitation imagined temporary angel families, street interventions, improvised rituals, an angel academy and an angel court. Documentation of the realized programme is to be added.",
-    "credit": "",
+    "credit": "Role: Co-organizer.",
     "links": [],
-    "selected": true
+    "selected": true,
+    "role": "Co-organizer"
   },
   {
     "id": "in-failure",
