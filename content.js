@@ -43,8 +43,7 @@ window.archive=[
     "zones": [
       "meeting",
       "games",
-      "field",
-      "press"
+      "field"
     ],
     "description": "A collective, month-long experiment in gathering on water in Zhujiajiao, Shanghai. The open call proposed conferences as temporary institutions in which participants could invent their own meeting titles, rules, roles and formats. Documentation of the realized programme is to be added.",
     "credit": "",
@@ -274,7 +273,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
@@ -295,7 +295,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
@@ -316,7 +317,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
@@ -337,7 +339,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China (print edition).",
     "credit": "",
@@ -358,7 +361,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
@@ -379,7 +383,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
@@ -400,7 +405,8 @@ window.archive=[
       "writing"
     ],
     "zones": [
-      "field"
+      "field",
+      "press"
     ],
     "description": "Published in The Art Newspaper China.",
     "credit": "",
