@@ -267,24 +267,6 @@ window.archive=[
     "selected": false
   },
   {
-    "id": "inventing-olympics",
-    "title": "Inventing the Olympics, and Playing Otherwise",
-    "year": "2023",
-    "tags": [
-      "writing",
-      "research",
-      "games"
-    ],
-    "zones": [
-      "field",
-      "games"
-    ],
-    "description": "MA thesis on play, game rules and the modern Olympic Games.",
-    "credit": "",
-    "links": [],
-    "selected": false
-  },
-  {
     "id": "review-0",
     "title": "Walking Between Reverence and Reflection: Gazing into Jiang Jie’s Mysteries of Life",
     "year": "2023",
